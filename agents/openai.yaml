@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Eval Regression"
+  short_description: "Run deterministic agent evaluations and regression checks"
+  default_prompt: "Use $agent-eval-regression-skill to evaluate this command-line agent project and compare it with a baseline."

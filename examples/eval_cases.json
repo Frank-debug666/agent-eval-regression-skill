@@ -1,0 +1,19 @@
+[
+  {
+    "id": "python-version",
+    "description": "确认 Python 可执行环境正常",
+    "command": "python --version",
+    "expected_exit_code": 0,
+    "stdout_contains": ["Python"],
+    "timeout_seconds": 10
+  },
+  {
+    "id": "fixture-content",
+    "description": "确认示例文件包含预期内容",
+    "command": "python -c \"from pathlib import Path; print(Path('examples/fixture.txt').read_text())\"",
+    "expected_exit_code": 0,
+    "stdout_contains": ["agent-eval-ready"],
+    "required_files": ["examples/fixture.txt"]
+  }
+]
+
